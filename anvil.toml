@@ -1,0 +1,6 @@
+[assets]
+files = [
+  "config.yaml",
+  "templates/",
+  "certs/ca.pem"
+]
